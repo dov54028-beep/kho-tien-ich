@@ -1,0 +1,90 @@
+{
+  "store": "Kho tiện ích Kho Game Âm Thanh",
+  "format": "kext-1",
+  "extensions": [
+    {
+      "id": "che-do-toi",
+      "name": "Chế độ tối",
+      "version": "1.0",
+      "author": "Kho Game Âm Thanh",
+      "description": "Đảo màu trang thành nền tối. Ảnh và video được giữ nguyên màu.",
+      "category": "Giao diện",
+      "match": "*",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-tien-ich/main/extensions/che-do-toi.kext",
+      "size": 509,
+      "sha256": "6ce5bf68c1b256e857416bbe99244210422b67c3abe7c8f687b090d97af18d78"
+    },
+    {
+      "id": "dong-ho-goc",
+      "name": "Đồng hồ góc trang",
+      "version": "1.0",
+      "author": "Kho Game Âm Thanh",
+      "description": "Hiện giờ và phút ở góc trên bên phải trang, cập nhật mỗi phút.",
+      "category": "Tiện ích",
+      "match": "*",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-tien-ich/main/extensions/dong-ho-goc.kext",
+      "size": 778,
+      "sha256": "1590e2612008b0c64218cf012c9733af1ea2067cfae8da0e72b8c1882aba5e6e"
+    },
+    {
+      "id": "nut-len-dau",
+      "name": "Nút lên đầu trang",
+      "version": "1.0",
+      "author": "Kho Game Âm Thanh",
+      "description": "Hiện nút Lên đầu trang ở góc dưới khi bạn kéo xuống xa. Nút có nhãn để TalkBack đọc.",
+      "category": "Trợ năng",
+      "match": "*",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-tien-ich/main/extensions/nut-len-dau.kext",
+      "size": 876,
+      "sha256": "b7298df4fa3e206b0ddeabbfbbbdefaaf428e311d9b2b798bbdfd48946e170b4"
+    },
+    {
+      "id": "phong-to-chu",
+      "name": "Phóng to chữ",
+      "version": "1.1",
+      "author": "Kho Game Âm Thanh",
+      "description": "Tăng cỡ chữ trên mọi trang web để dễ đọc hơn.",
+      "category": "Trợ năng",
+      "match": "*",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-tien-ich/main/extensions/phong-to-chu.kext",
+      "size": 479,
+      "sha256": "1fb40f1198932cf2b5f33b012f7abea678d97adc132dd9bc40bc48b3ae091a43"
+    },
+    {
+      "id": "tat-hoat-anh",
+      "name": "Tắt hoạt ảnh",
+      "version": "1.0",
+      "author": "Kho Game Âm Thanh",
+      "description": "Tắt chuyển động và hiệu ứng trên trang, giúp người nhạy cảm với chuyển động dễ đọc hơn.",
+      "category": "Giao diện",
+      "match": "*",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-tien-ich/main/extensions/tat-hoat-anh.kext",
+      "size": 516,
+      "sha256": "292ad4ebdf4abd021c7d5b67dee748468f74b150a82f543095c3763462a33d61"
+    },
+    {
+      "id": "thoi-gian-doc",
+      "name": "Thời gian đọc",
+      "version": "1.0",
+      "author": "Kho Game Âm Thanh",
+      "description": "Ước tính số phút đọc và số từ của bài viết, hiện ở góc trên bên trái.",
+      "category": "Đọc",
+      "match": "*",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-tien-ich/main/extensions/thoi-gian-doc.kext",
+      "size": 862,
+      "sha256": "9f0a462207711a38a67049240d11a3d44de872c8f368905ef1dc9b83b6d36581"
+    },
+    {
+      "id": "tuong-phan-cao",
+      "name": "Tương phản cao",
+      "version": "1.0",
+      "author": "Kho Game Âm Thanh",
+      "description": "Nền tối, chữ trắng và liên kết vàng, dễ nhìn hơn cho người thị lực kém.",
+      "category": "Trợ năng",
+      "match": "*",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-tien-ich/main/extensions/tuong-phan-cao.kext",
+      "size": 595,
+      "sha256": "d14d1f80b9accd945b303b0a4907632200bcefea3af8dc00776126315a1576e1"
+    }
+  ]
+}
