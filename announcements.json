@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "date": "2026-11-28",
+      "type": "update",
+      "title": "Bản 2.0 build 14",
+      "text": "Bản này thêm: nói chuyện với boss (trả lời ngoại tuyến, hoặc bằng Gemini khi bật API và nhập khóa); tùy chọn cho boss tìm Google khi dùng API; chọn số chỗ khi tạo bàn; bàn chỉ bắt đầu khi có đủ 2 người; cửa hàng tiện ích mở rộng (.kext); thông báo hệ thống này. Bản này cũng sửa lỗi xin quyền micro khi dùng tìm kiếm bằng giọng nói trên YouTube, nhưng lỗi này chưa được xác nhận trên điện thoại."
+    },
+    {
+      "date": "2026-11-28",
+      "type": "bug",
+      "title": "Bảng xếp hạng không có nút xóa",
+      "text": "Hiện không có nút xóa bảng xếp hạng trong ứng dụng. Bảng chỉ bị xóa khi gỡ cài đặt hoặc xóa dữ liệu ứng dụng trong cài đặt Android. Xóa dữ liệu duyệt web không ảnh hưởng đến bảng xếp hạng."
+    },
+    {
+      "date": "2026-11-28",
+      "type": "bug",
+      "title": "Chưa kiểm tra trên điện thoại",
+      "text": "Các tính năng mới trong bản này (chat với boss, tiện ích mở rộng, cửa hàng tiện ích, chọn số chỗ, bàn chờ đủ 2 người) mới được kiểm tra bằng biên dịch và mô phỏng logic. Nếu gặp lỗi khi dùng, hãy báo lại."
+    },
+    {
+      "date": "2026-11-28",
+      "type": "update",
+      "title": "Giải đấu do máy tổ chức",
+      "text": "Một số bàn trong danh sách được ghi nhãn Giải đấu do robot tổ chức. Các bàn này do máy tự chơi giữa những người chơi ảo. Kết quả được ghi vào bảng xếp hạng như các ván khác, và không có người thật tham gia."
+    }
+  ]
+}
